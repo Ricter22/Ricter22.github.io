@@ -9,6 +9,7 @@
 {% unless include.compact %}<div class="archive__item-excerpt">{{ post.excerpt | markdownify }}</div>{% endunless %}
 <div class="paper-actions">
 {% if post.paperurl %}<a href="{{ post.paperurl }}" aria-label="Read {{ post.title | escape }}">Paper &nearr;</a>{% endif %}
+{% if post.projecturl %}<a href="{{ post.projecturl }}" aria-label="Project page for {{ post.title | escape }}">Project page &nearr;</a>{% endif %}
 {% if post.codeurl %}<a href="{{ post.codeurl }}">Code &nearr;</a>{% endif %}
 {% if post.slidesurl %}<a href="{{ post.slidesurl }}">Slides &nearr;</a>{% endif %}
 {% if post.bibtexurl %}<a href="{{ post.bibtexurl }}">BibTeX</a>{% endif %}
